@@ -5,6 +5,12 @@
 Designed for speed, visual clarity, and strong default security, Akan OS combines a modern centered-taskbar layout with custom GTK 4 / Libadwaita utilities, strict application sandboxing, encrypted immutable file storage, and zero proprietary fonts or telemetry.
 
 ---
+## Official Website & Download
+
+* **Official Website:** https://akan-os.pages.dev
+* **Direct ISO Download (Internet Archive — 3.95 GB / 3.68 GiB):** https://archive.org/download/akan-os-1.0-amd64/akan-os-1.0-amd64.iso
+* **Internet Archive Page & Torrent:** https://archive.org
+* **SHA-256 Checksum:** `5c04c12139b1799c4e418f6212f48de05edceee13106bd9280747006d5d794b1`
 
 ## Key Features
 
